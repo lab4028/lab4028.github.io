@@ -1,1 +1,172 @@
-{"title": {"text": "2026년 3분기 설비 구매와 1년 전 같은 분기 (금융리스 제외)", "subtext": "출처: 각 사 SEC 10-Q·10-K·실적 보도자료(8-K), SEC XBRL · 증가율은 계산\n기준일: 2026-09-30 끝난 분기\n범례를 누르면 계열을 켜고 끌 수 있다", "left": 0, "top": 0, "textStyle": {"fontSize": 14, "fontWeight": "bold"}, "subtextStyle": {"fontSize": 11, "color": "#666666", "lineHeight": 16}}, "grid": {"left": 40, "right": 8, "top": 140, "bottom": 104}, "tooltip": {"trigger": "axis", "axisPointer": {"type": "shadow"}}, "xAxis": {"type": "category", "data": ["아마존\n(+120.1%)", "알파벳\n(+114.4%)", "마이크로소프트\n(+103.0%)", "메타\n(+80.3%)"], "axisTick": {"show": false}, "axisLabel": {"interval": 0, "fontSize": 11, "lineHeight": 14}}, "yAxis": {"type": "value", "name": "백만 달러", "nameTextStyle": {"align": "left", "color": "#666666"}, "min": 0, "max": 90000, "axisLabel": {"fontSize": 10}}, "color": ["#a9bad6", "#1f3a68"], "series": [{"name": "2025년 3분기", "type": "bar", "data": [{"value": 35095, "label": {"formatter": "35,095"}}, {"value": 23953, "label": {"formatter": "23,953"}}, {"value": 19394, "label": {"formatter": "19,394"}}, {"value": 18829, "label": {"formatter": "18,829"}}], "label": {"show": true, "position": "top", "fontSize": 10}}, {"name": "2026년 3분기", "type": "bar", "data": [{"value": 77259, "label": {"formatter": "77,259"}}, {"value": 51355, "label": {"formatter": "51,355"}}, {"value": 39367, "label": {"formatter": "39,367"}}, {"value": 33942, "label": {"formatter": "33,942"}}], "label": {"show": true, "position": "top", "fontSize": 10}}], "graphic": [{"type": "text", "right": 4, "bottom": 4, "style": {"text": "Report 4028", "fill": "#1f3a68", "fontSize": 12, "fontWeight": "bold"}}, {"type": "text", "left": 0, "bottom": 24, "style": {"text": "괄호 안은 1년 전 같은 분기 대비 증가율(계산). 4곳 합계 97,271 → 201,923 (+107.6%, 계산).\nMSFT 2026년 3분기 = 회계연도 FY27 1분기", "fill": "#666666", "fontSize": 10, "lineHeight": 14}}], "legend": {"top": 84, "left": 0, "itemWidth": 14, "itemHeight": 10, "textStyle": {"fontSize": 11}, "data": ["2025년 3분기", "2026년 3분기"]}}
+{
+  "title": {
+    "text": "2026년 3분기 설비 구매와 1년 전 같은 분기\n(금융리스 제외)",
+    "subtext": "출처: 각 사 SEC 10-Q·10-K·실적 보도자료(8-K), SEC XBRL ·\n증가율은 계산\n기준일: 2026-09-30 끝난 분기\n범례를 누르면 계열을 켜고 끌 수 있다",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 176,
+    "bottom": 118
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "shadow"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "아마존\n(+120.1%)",
+      "알파벳\n(+114.4%)",
+      "마이크로소프트\n(+103.0%)",
+      "메타\n(+80.3%)"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "백만 달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    },
+    "min": 0,
+    "max": 90000,
+    "axisLabel": {
+      "fontSize": 10
+    }
+  },
+  "color": [
+    "#a9bad6",
+    "#1f3a68"
+  ],
+  "series": [
+    {
+      "name": "2025년 3분기",
+      "type": "bar",
+      "data": [
+        {
+          "value": 35095,
+          "label": {
+            "formatter": "35,095"
+          }
+        },
+        {
+          "value": 23953,
+          "label": {
+            "formatter": "23,953"
+          }
+        },
+        {
+          "value": 19394,
+          "label": {
+            "formatter": "19,394"
+          }
+        },
+        {
+          "value": 18829,
+          "label": {
+            "formatter": "18,829"
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    },
+    {
+      "name": "2026년 3분기",
+      "type": "bar",
+      "data": [
+        {
+          "value": 77259,
+          "label": {
+            "formatter": "77,259"
+          }
+        },
+        {
+          "value": 51355,
+          "label": {
+            "formatter": "51,355"
+          }
+        },
+        {
+          "value": 39367,
+          "label": {
+            "formatter": "39,367"
+          }
+        },
+        {
+          "value": 33942,
+          "label": {
+            "formatter": "33,942"
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Report 4028",
+        "fill": "#1f3a68",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 24,
+      "style": {
+        "text": "괄호 안은 1년 전 같은 분기 대비 증가율(계산). 4곳 합계 97,271 →\n201,923 (+107.6%, 계산).\nMSFT 2026년 3분기 = 회계연도 FY27 1분기",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ],
+  "legend": {
+    "top": 120,
+    "left": 0,
+    "itemWidth": 14,
+    "itemHeight": 10,
+    "textStyle": {
+      "fontSize": 11
+    },
+    "data": [
+      "2025년 3분기",
+      "2026년 3분기"
+    ]
+  }
+}
