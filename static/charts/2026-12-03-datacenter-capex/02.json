@@ -1,0 +1,187 @@
+{
+  "title": {
+    "text": "하이퍼스케일러 4곳 분기 설비 구매 추이 (금융리스 제외)",
+    "subtext": "출처: 각 사 SEC 10-Q·10-K·실적 보도자료(8-K), SEC XBRL\n기준일: 2026-09-30 끝난 분기\n범례를 누르면 계열을 켜고 끌 수 있다",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 140,
+    "bottom": 104
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "line"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "2025년\n3분기",
+      "2025년\n4분기",
+      "2026년\n1분기",
+      "2026년\n2분기",
+      "2026년\n3분기"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "백만 달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    },
+    "min": 0,
+    "max": 90000,
+    "axisLabel": {
+      "fontSize": 10
+    }
+  },
+  "color": [
+    "#1f3a68",
+    "#c0504d",
+    "#7f8c8d",
+    "#d9962b"
+  ],
+  "series": [
+    {
+      "name": "아마존",
+      "type": "line",
+      "data": [
+        35095,
+        39522,
+        44203,
+        54208,
+        77259
+      ],
+      "label": {
+        "show": false,
+        "position": "top",
+        "fontSize": 10
+      },
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.2
+      }
+    },
+    {
+      "name": "알파벳",
+      "type": "line",
+      "data": [
+        23953,
+        27851,
+        35674,
+        44924,
+        51355
+      ],
+      "label": {
+        "show": false,
+        "position": "top",
+        "fontSize": 10
+      },
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.2
+      }
+    },
+    {
+      "name": "마이크로소프트",
+      "type": "line",
+      "data": [
+        19394,
+        29876,
+        30876,
+        35802,
+        39367
+      ],
+      "label": {
+        "show": false,
+        "position": "top",
+        "fontSize": 10
+      },
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.2
+      }
+    },
+    {
+      "name": "메타",
+      "type": "line",
+      "data": [
+        18829,
+        21383,
+        18997,
+        30116,
+        33942
+      ],
+      "label": {
+        "show": false,
+        "position": "top",
+        "fontSize": 10
+      },
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.2
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Report 4028",
+        "fill": "#1f3a68",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 24,
+      "style": {
+        "text": "현금흐름표 설비 구매 줄(금융리스 제외)로 같은 기준을 맞춤. 회사 발표 설비투자와 다를 수 있음.\nMSFT는 달력 분기 기준(2026년 3분기 = FY27 1분기). MSFT·META 2026년 2분기, AMZN·META 2025년 4분기는 누적값 차감 계산",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ],
+  "legend": {
+    "top": 84,
+    "left": 0,
+    "itemWidth": 14,
+    "itemHeight": 10,
+    "textStyle": {
+      "fontSize": 11
+    },
+    "data": [
+      "아마존",
+      "알파벳",
+      "마이크로소프트",
+      "메타"
+    ]
+  }
+}
