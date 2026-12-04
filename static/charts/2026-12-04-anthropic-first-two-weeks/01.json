@@ -1,0 +1,118 @@
+{
+  "title": {
+    "text": "앤트로픽(ANT) 상장 뒤 10거래일 종가 (공모가 83달러)",
+    "subtext": "출처: 나스닥 과거 시세(11/19~12/2)·나스닥 시세(12/3 종가), SEC 424B4(공모가)\n기준일: 2026-12-03(미국) 종가",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 96,
+    "bottom": 104
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "line"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "11/19",
+      "11/20",
+      "11/23",
+      "11/24",
+      "11/25",
+      "11/27",
+      "11/30",
+      "12/1",
+      "12/2",
+      "12/3"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    },
+    "min": 70,
+    "max": 130
+  },
+  "color": [
+    "#2e7d4f",
+    "#c0504d",
+    "#7f8c8d"
+  ],
+  "series": [
+    {
+      "name": "종가",
+      "type": "line",
+      "data": [
+        "97.17",
+        "88.91",
+        "87.64",
+        "81.91",
+        "82.79",
+        "91.88",
+        "106.45",
+        "110.76",
+        "111.78",
+        "120.93"
+      ],
+      "label": {
+        "show": false,
+        "position": "top",
+        "fontSize": 10
+      },
+      "symbolSize": 6,
+      "lineStyle": {
+        "width": 2.2
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Memo 4028",
+        "fill": "#2e7d4f",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 24,
+      "style": {
+        "text": "공모가 83달러보다 낮게 끝난 날은 11/24·11/25 이틀. 11/26 휴장, 11/27 조기 폐장. 세로축은 70달러부터.",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ]
+}
