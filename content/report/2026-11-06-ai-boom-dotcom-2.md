@@ -4,6 +4,12 @@ date: 2026-11-06T04:30:00+09:00
 tickers: ["CSCO", "MU", "NVDA", "MSFT", "GEV"]
 ---
 
+**정정·업데이트 | 2026년 12월 11일 기준**
+
+- 엔비디아가 12월 9일 제출한 분기보고서에 따르면, 10월 25일 기준 총재고는 **397억 달러**, 공급·생산능력 약정은 **3,900억 달러**다. 본문의 **316억 달러**와 **2,790억 달러**는 7월 기준이다. 3,900억 달러는 앞으로의 조달 약정으로, 이미 지출한 돈이나 고객 매출이 아니다. [NVIDIA 10-Q, 주석 7·10](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- GE 버노바의 **116GW**는 6월 말 수치다. 9월 말 기준은 **122GW**로, 장비 수주잔고 **64GW**와 주문 전 생산 슬롯 예약 **58GW**로 나뉜다. 터빈 인도 시점은 기종과 계약에 따라 달라진다. [GE 버노바 3분기 발표](https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance)
+- 본문의 코파일럿 **약 7%**는 같은 시점·대상의 분자와 분모로 확인된 도입률이 아니다. 마이크로소프트가 7월 발표한 것은 **유료 좌석 3,000만 개 초과**이며, 10월에는 새 좌석 수를 공개하지 않았다. 시스코의 **22.5억 달러**도 재고 상각으로만 보기보다 **과잉 재고 관련 비용**으로 읽는 것이 정확하다. [Microsoft 7월](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) · [Microsoft 10월](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1) · [Cisco 2001년 3분기 발표](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2001/m05/cisco-systems-reports-third-quarter-earnings.html)
+
 1편에서 시스코(CSCO) 주가가 실적보다 약 1년 먼저 꺾였다고 썼다. 그 1년 뒤 실적도 꺾였다. 2001년 회계연도 3분기(2001년 2\~4월) 매출은 전년 같은 분기보다 4% 줄었고, 시스코는 과잉 재고 22.5억 달러를 상각하며 순손실 26.9억 달러를 냈다.
 
 수요가 넘친다던 회사가 왜 1년 만에 재고를 떠안았을까. 이 글은 그 답을 병목에서 찾는다. 병목은 흐름 전체를 막는 가장 좁은 지점이다. 만드는 쪽이 막히면 공급 병목, 쓰는 쪽이 막히면 수요 병목이다.
