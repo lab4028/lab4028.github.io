@@ -55,7 +55,7 @@
   },
   "color": [
     "#b5541c",
-    "#c0504d",
+    "#4a6f8a",
     "#7f8c8d"
   ],
   "series": [
@@ -80,12 +80,42 @@
       "name": "설비투자(지출, 음수로 표시)",
       "type": "bar",
       "data": [
-        "-85",
-        "-120",
-        "-186",
-        "-165",
-        "-285",
-        "-308"
+        {
+          "value": "-85",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-120",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-186",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-165",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-285",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-308",
+          "label": {
+            "position": "bottom"
+          }
+        }
       ],
       "label": {
         "show": true,
@@ -97,12 +127,42 @@
       "name": "잉여현금흐름",
       "type": "bar",
       "data": [
-        "-4",
-        "-100",
-        "-115",
-        "-19",
-        "-54",
-        "-244"
+        {
+          "value": "-4",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-100",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-115",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-19",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-54",
+          "label": {
+            "position": "bottom"
+          }
+        },
+        {
+          "value": "-244",
+          "label": {
+            "position": "bottom"
+          }
+        }
       ],
       "label": {
         "show": true,
