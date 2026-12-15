@@ -25,10 +25,15 @@ disableKinds = ["taxonomy", "term"]
     pageRef = "/memo"
     weight = 2
   [[menus.main]]
+    name = "Company 4028"
+    identifier = "company"
+    pageRef = "/company"
+    weight = 3
+  [[menus.main]]
     name = "About"
     identifier = "about"
     pageRef = "/about"
-    weight = 3
+    weight = 4
 
 [markup.goldmark.renderer]
   unsafe = true
