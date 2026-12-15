@@ -1,0 +1,122 @@
+{
+  "title": {
+    "text": "오라클 영업현금흐름과 고객 선수금: 최근 두 분기",
+    "subtext": "출처: Oracle Form 8-K Exhibit 99.1 (2026.09.10, 2026.12.14) · 선수금은 회사 자료 기준\n기준일: 2026-12-15\n범례를 누르면 계열을 켜고 끌 수 있다",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 140,
+    "bottom": 104
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "shadow"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "FY2027 1분기",
+      "FY2027 2분기"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "억 달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    }
+  },
+  "color": [
+    "#b5541c",
+    "#c0504d",
+    "#7f8c8d"
+  ],
+  "series": [
+    {
+      "name": "영업현금흐름",
+      "type": "bar",
+      "data": [
+        "231.0",
+        "64.1"
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    },
+    {
+      "name": "고객 선수금 증가액",
+      "type": "bar",
+      "data": [
+        "113.6",
+        "5.0"
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Company 4028",
+        "fill": "#b5541c",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 24,
+      "style": {
+        "text": "선수금은 영업현금흐름 안에 들어 있는 항목이다(따로 더해지는 돈이 아니다).\n2분기 선수금 = 회사 자료 6개월 누계 118.67억 달러 − 1분기 113.63억 달러.",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ],
+  "legend": {
+    "top": 84,
+    "left": 0,
+    "itemWidth": 14,
+    "itemHeight": 10,
+    "textStyle": {
+      "fontSize": 11
+    },
+    "data": [
+      "영업현금흐름",
+      "고객 선수금 증가액"
+    ]
+  }
+}
