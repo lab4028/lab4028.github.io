@@ -1,0 +1,152 @@
+{
+  "title": {
+    "text": "오라클 분기 현금흐름: 영업현금흐름·설비투자·잉여현금흐름",
+    "subtext": "출처: Oracle Form 8-K Exhibit 99.1 (2026.09.10, 2026.12.14)\n기준일: 2026-12-15\n범례를 누르면 계열을 켜고 끌 수 있다",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 140,
+    "bottom": 104
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "shadow"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "FY2026\n1분기",
+      "FY2026\n2분기",
+      "FY2026\n3분기",
+      "FY2026\n4분기",
+      "FY2027\n1분기",
+      "FY2027\n2분기"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "억 달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    }
+  },
+  "color": [
+    "#b5541c",
+    "#c0504d",
+    "#7f8c8d"
+  ],
+  "series": [
+    {
+      "name": "영업현금흐름",
+      "type": "bar",
+      "data": [
+        "81",
+        "21",
+        "72",
+        "146",
+        "231",
+        "64"
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    },
+    {
+      "name": "설비투자(지출, 음수로 표시)",
+      "type": "bar",
+      "data": [
+        "-85",
+        "-120",
+        "-186",
+        "-165",
+        "-285",
+        "-308"
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    },
+    {
+      "name": "잉여현금흐름",
+      "type": "bar",
+      "data": [
+        "-4",
+        "-100",
+        "-115",
+        "-19",
+        "-54",
+        "-244"
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 10
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Company 4028",
+        "fill": "#b5541c",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 24,
+      "style": {
+        "text": "오라클 회계연도는 6월 1일에 시작한다(FY2027 2분기 = 2026년 9~11월). 잉여현금흐름 = 영업현금흐름 − 설비투자.",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ],
+  "legend": {
+    "top": 84,
+    "left": 0,
+    "itemWidth": 14,
+    "itemHeight": 10,
+    "textStyle": {
+      "fontSize": 11
+    },
+    "data": [
+      "영업현금흐름",
+      "설비투자(지출, 음수로 표시)",
+      "잉여현금흐름"
+    ]
+  }
+}
