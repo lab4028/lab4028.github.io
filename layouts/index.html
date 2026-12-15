@@ -18,7 +18,7 @@
       {{ range first 5 (where site.RegularPages "Section" "memo") }}{{ partial "post-item.html" . }}{{ end }}
     </ul>
   </section>
-  <section class="col-wide">
+  <section>
     <div class="sec-head"><h2 class="c-company">Company 4028</h2><a href="{{ "company/" | relURL }}">전체 보기 →</a></div>
     <ul class="post-list">
       {{ range first 5 (where site.RegularPages "Section" "company") }}{{ partial "post-item.html" . }}{{ else }}<li class="post-empty muted">첫 기업분석을 준비하고 있습니다.</li>{{ end }}
