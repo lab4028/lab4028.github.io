@@ -8,7 +8,7 @@
 4. **Actions** 탭에서 배포가 끝나기를 1~2분 기다린 뒤 `https://아이디.github.io`에 접속한다.
 
 ## 글 올리기
-- 본글은 `content/report/`, 메모는 `content/memo/` 폴더에 `.md` 파일을 추가한다.
+- 본글은 `content/report/`, 메모는 `content/memo/`, 기업분석은 `content/company/` 폴더에 `.md` 파일을 추가한다.
 - 파일 이름 예시: `2026-12-02-nvidia-q3.md` (영문·숫자·하이픈 권장)
 - 파일 맨 위에는 아래 형식을 넣는다.
 
