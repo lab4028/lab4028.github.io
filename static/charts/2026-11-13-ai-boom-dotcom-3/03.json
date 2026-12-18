@@ -1,0 +1,103 @@
+{
+ "title": {
+  "text": "건당 비용이 절반이 되면, 총량은 쓰는 횟수에 달렸다",
+  "subtext": "출처: 설명용 계산(실제 통계 아님)\n실제 값: TechCrunch 2026.12.9 보도\n(시타델증권·램프 연구)\n기준일: 2026-12-15",
+  "left": 0,
+  "top": 0,
+  "textStyle": {
+   "fontSize": 14,
+   "fontWeight": "bold"
+  },
+  "subtextStyle": {
+   "fontSize": 11,
+   "color": "#666666",
+   "lineHeight": 16
+  }
+ },
+ "grid": {
+  "left": 40,
+  "right": 8,
+  "top": 130,
+  "bottom": 175
+ },
+ "tooltip": {
+  "trigger": "axis",
+  "axisPointer": {
+   "type": "shadow"
+  }
+ },
+ "xAxis": {
+  "type": "category",
+  "data": [
+   "가정\n건수 1.5배\n→ 75",
+   "가정\n건수 2배\n→ 100",
+   "가정\n건수 3배\n→ 150",
+   "실제\n시타델·램프\n→ 약 100"
+  ],
+  "axisTick": {
+   "show": false
+  },
+  "axisLabel": {
+   "interval": 0,
+   "fontSize": 10,
+   "lineHeight": 14
+  }
+ },
+ "yAxis": {
+  "type": "value",
+  "name": "총량 (처음 = 100)",
+  "nameTextStyle": {
+   "align": "left",
+   "color": "#666666"
+  },
+  "min": 0,
+  "max": 180,
+  "interval": 30
+ },
+ "color": [
+  "#1f3a68",
+  "#c0504d",
+  "#7f8c8d"
+ ],
+ "series": [
+  {
+   "name": "총량 = 건당 비용 × 건수",
+   "type": "bar",
+   "data": [
+    75,
+    100,
+    150,
+    100
+   ],
+   "label": {
+    "show": true,
+    "position": "top",
+    "fontSize": 10
+   }
+  }
+ ],
+ "graphic": [
+  {
+   "type": "text",
+   "right": 4,
+   "bottom": 4,
+   "style": {
+    "text": "Report 4028",
+    "fill": "#1f3a68",
+    "fontSize": 12,
+    "fontWeight": "bold"
+   }
+  },
+  {
+   "type": "text",
+   "left": 0,
+   "bottom": 24,
+   "style": {
+    "text": "가정: 같은 작업의 건당 비용(에너지·돈)이 절반일 때의\n설명용 계산. 두 배가 경계선이다.\n실제: 7월 말 이후 토큰 사용량 +89%,\n토큰당 가격 −47% → 지출 0.53 × 1.89 ≈ 1.0(보도는 '제자리').\n토큰 지출(달러)이 그대로라고 메모리·전력 총량이\n그대로라는 뜻은 아니다.",
+    "fill": "#666666",
+    "fontSize": 10,
+    "lineHeight": 14
+   }
+  }
+ ]
+}
