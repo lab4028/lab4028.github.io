@@ -1,0 +1,145 @@
+{
+  "title": {
+    "text": "FQ1-27 현금: 고객 예치금 136.6억 달러는 매출이 아니다",
+    "subtext": "출처: Micron 보도자료 현금흐름표(2026-12-17),\nPrepared Remarks FQ1-27·FQ4-26 · 기준일: 2026-12-18 KST",
+    "left": 0,
+    "top": 0,
+    "textStyle": {
+      "fontSize": 14,
+      "fontWeight": "bold"
+    },
+    "subtextStyle": {
+      "fontSize": 11,
+      "color": "#666666",
+      "lineHeight": 16
+    }
+  },
+  "grid": {
+    "left": 40,
+    "right": 8,
+    "top": 90,
+    "bottom": 110
+  },
+  "tooltip": {
+    "trigger": "axis",
+    "axisPointer": {
+      "type": "shadow"
+    }
+  },
+  "xAxis": {
+    "type": "category",
+    "data": [
+      "영업활동\n현금흐름",
+      "조정 FCF\n(순 설비투자 뺀 뒤)",
+      "고객 예치금\n(재무활동)"
+    ],
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "interval": 0,
+      "fontSize": 11,
+      "lineHeight": 14
+    }
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "억 달러",
+    "nameTextStyle": {
+      "align": "left",
+      "color": "#666666"
+    }
+  },
+  "color": [
+    "#2e7d4f"
+  ],
+  "series": [
+    {
+      "name": "FQ1-27 (억 달러)",
+      "type": "bar",
+      "barWidth": "50%",
+      "data": [
+        {
+          "value": 482.5,
+          "itemStyle": {
+            "color": "#2e7d4f"
+          }
+        },
+        {
+          "value": 365.2,
+          "itemStyle": {
+            "color": "#4f9a6b"
+          }
+        },
+        {
+          "value": 136.6,
+          "itemStyle": {
+            "color": "#ffffff",
+            "borderColor": "#7f8c8d",
+            "borderWidth": 2,
+            "borderType": "dashed",
+            "decal": {
+              "symbol": "none",
+              "dashArrayX": [
+                1,
+                0
+              ],
+              "dashArrayY": [
+                3,
+                5
+              ],
+              "rotation": -0.785,
+              "color": "#c7cdcf"
+            }
+          }
+        }
+      ],
+      "label": {
+        "show": true,
+        "position": "top",
+        "fontSize": 11,
+        "formatter": "{c}억"
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": "none",
+        "lineStyle": {
+          "color": "#7f8c8d",
+          "type": "dashed"
+        },
+        "label": {
+          "show": false
+        },
+        "data": [
+          {
+            "xAxis": 1.5
+          }
+        ]
+      }
+    }
+  ],
+  "graphic": [
+    {
+      "type": "text",
+      "right": 4,
+      "bottom": 4,
+      "style": {
+        "text": "Memo 4028",
+        "fill": "#2e7d4f",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      }
+    },
+    {
+      "type": "text",
+      "left": 0,
+      "bottom": 22,
+      "style": {
+        "text": "고객 예치금 = 전략적 고객 계약(SCA) 등의\n고객이 맡긴 돈. 재무활동 현금 유입이며 매출도, FCF도 아니다.\nSCA 예치금은 계약 후반에 돌려준다\n(최소 구매 조건 충족 시, 9월 회사 설명).",
+        "fill": "#666666",
+        "fontSize": 10,
+        "lineHeight": 14
+      }
+    }
+  ]
+}
