@@ -127,7 +127,7 @@ main > .post-list:last-child { margin-bottom: 80px; }
   .hero h1 { font-size: 30px; }
   .columns { grid-template-columns: 1fr; gap: 48px; }
   .post-head h1 { font-size: 26px; }
-  nav { gap: 4px 12px; font-size: 14px; flex-wrap: wrap; }
+  nav { display: grid; grid-template-columns: repeat(2, max-content); justify-items: start; gap: 2px 16px; width: 100%; font-size: 14px; }
   .header-inner { height: auto; min-height: 62px; flex-wrap: wrap; gap: 4px 16px; padding-top: 10px; padding-bottom: 10px; }
   .logo { font-size: 17px; }
 }
