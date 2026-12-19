@@ -60,6 +60,11 @@ nav a.nav-about.active { color: var(--ink); border-color: var(--ink); }
 .lead .lead-note { margin-top: 16px; font-size: 15px; color: var(--muted); }
 
 .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 40px; padding-bottom: 80px; }
+/* 홈 칸: 넓은 화면에서는 4칸 한 줄 (칸 영역만 최대 1160px로 넓힘) */
+@media (min-width: 1001px) {
+  .columns { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; width: min(1160px, calc(100vw - 44px)); margin-left: calc(50% - min(580px, 50vw - 22px)); }
+  .columns .post-item h3 { font-size: 17px; }
+}
 .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 6px; }
 .sec-head h2 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
 .sec-head a { font-size: 13px; color: var(--muted); }
