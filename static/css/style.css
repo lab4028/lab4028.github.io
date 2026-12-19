@@ -11,6 +11,8 @@
   --memo-soft: #e7f3ec;
   --company: #b5541c;     /* Company 4028 — 주황색 */
   --company-soft: #fbeee5;
+  --industry: #5b3f8c;    /* Industry 4028 — 보라색 */
+  --industry-soft: #efe9f6;
   --max: 760px;
 }
 
@@ -39,12 +41,14 @@ nav a:hover { color: var(--ink); }
 nav a.nav-report.active { color: var(--report); border-color: var(--report); }
 nav a.nav-memo.active { color: var(--memo); border-color: var(--memo); }
 nav a.nav-company.active { color: var(--company); border-color: var(--company); }
+nav a.nav-industry.active { color: var(--industry); border-color: var(--industry); }
 nav a.nav-about.active { color: var(--ink); border-color: var(--ink); }
 
 /* Colors */
 .c-report { color: var(--report); }
 .c-memo { color: var(--memo); }
 .c-company { color: var(--company); }
+.c-industry { color: var(--industry); }
 
 /* Home */
 .hero { padding: 72px 0 48px; }
@@ -55,7 +59,7 @@ nav a.nav-about.active { color: var(--ink); border-color: var(--ink); }
 .lead p + p { margin-top: 8px; }
 .lead .lead-note { margin-top: 16px; font-size: 15px; color: var(--muted); }
 
-.columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; padding-bottom: 80px; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 40px; padding-bottom: 80px; }
 .sec-head { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 6px; }
 .sec-head h2 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.01em; }
 .sec-head a { font-size: 13px; color: var(--muted); }
@@ -72,6 +76,7 @@ nav a.nav-about.active { color: var(--ink); border-color: var(--ink); }
 .kind-report .tag { background: var(--report-soft); color: var(--report); }
 .kind-memo .tag { background: var(--memo-soft); color: var(--memo); }
 .kind-company .tag { background: var(--company-soft); color: var(--company); }
+.kind-industry .tag { background: var(--industry-soft); color: var(--industry); }
 .post-empty { padding: 18px 0; font-size: 14.5px; }
 
 .list-head { padding: 56px 0 8px; }
@@ -93,10 +98,12 @@ main > .post-list:last-child { margin-bottom: 80px; }
 .prose a { color: var(--report); text-decoration: underline; text-underline-offset: 3px; }
 .kind-memo .prose a { color: var(--memo); }
 .kind-company .prose a { color: var(--company); }
+.kind-industry .prose a { color: var(--industry); }
 .prose img { max-width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); display: block; margin: 10px auto; }
 .prose blockquote { margin: 24px 0; padding: 14px 20px; background: var(--report-soft); border-left: 4px solid var(--report); border-radius: 0 6px 6px 0; color: var(--ink); }
 .kind-memo .prose blockquote { background: var(--memo-soft); border-left-color: var(--memo); }
 .kind-company .prose blockquote { background: var(--company-soft); border-left-color: var(--company); }
+.kind-industry .prose blockquote { background: var(--industry-soft); border-left-color: var(--industry); }
 .prose blockquote p:last-child { margin: 0; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 20px 0 26px; font-variant-numeric: tabular-nums; }
 .prose th, .prose td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; }
