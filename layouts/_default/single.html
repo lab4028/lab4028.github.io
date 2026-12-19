@@ -1,9 +1,9 @@
 {{ define "main" }}
 <article class="post kind-{{ .Section }}">
   <header class="post-head">
-    {{ if in (slice "report" "memo" "company") .Section }}
+    {{ if in (slice "report" "memo" "company" "industry") .Section }}
     <div class="meta">
-      <span class="tag">{{ if eq .Section "memo" }}Memo 4028{{ else if eq .Section "company" }}Company 4028{{ else }}Report 4028{{ end }}</span>
+      <span class="tag">{{ if eq .Section "memo" }}Memo 4028{{ else if eq .Section "company" }}Company 4028{{ else if eq .Section "industry" }}Industry 4028{{ else }}Report 4028{{ end }}</span>
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006년 1월 2일" }}</time>
     </div>
     {{ end }}
@@ -14,7 +14,7 @@
   <div class="prose">
     {{ .Content }}
   </div>
-  {{ if in (slice "report" "memo" "company") .Section }}
+  {{ if in (slice "report" "memo" "company" "industry") .Section }}
   <nav class="post-nav">
     {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ else }}<span></span>{{ end }}
     {{ with .NextInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
